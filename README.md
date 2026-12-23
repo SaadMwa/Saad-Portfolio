@@ -7,7 +7,7 @@
 Engineering portfolio for **Saad Tariq**, Full-Stack Software Engineer specializing in full-stack SaaS products, secure backend systems, real-time applications, and practical AI integrations.
 
 ## 💼 Professional Experience
-- **AlgoHub** — Full-Stack Developer (*July 2026 – Present*)
+- **AlgoHub** — Full-Stack Developer (*July 2026 – October 2026*)
 - **Fingerprint** — Software Engineer (*June 2026 – July 2026*)
 
 ## 🚀 Featured Flagship Projects
@@ -16,7 +16,7 @@ Engineering portfolio for **Saad Tariq**, Full-Stack Software Engineer specializ
 2. **AI-Powered Store Management System** (*Independent*)
    - Full-stack SaaS with natural language command parser executing verified database CRUD operations.
 3. **University CMS and Website** (*Client Work*)
-   - Static-to-dynamic platform migration with Next.js frontend, Express API backend, MySQL database, and CMS dashboard.
+   - Static-to-dynamic platform migration with PHP, MySQL, and a CMS dashboard. Completed and handed over to the client.
 4. **ConnectHub — Video Calling Platform** (*Independent*)
    - WebRTC peer-to-peer streaming, Socket.io signaling, Zod schema validation, JWT refresh-token rotation.
 5. **Client Manager** (*Independent*)

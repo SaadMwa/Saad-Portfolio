@@ -1,46 +1,104 @@
 %PDF-1.4
-1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
-2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
-3 0 obj << /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /MediaBox [0 0 612 792] /Contents 6 0 R >> endobj
-4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
-5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
-6 0 obj << /Length 1200 >>
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 7 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://saad-portfolio-sigma.vercel.app)
+>> /Border [ 0 0 0 ] /Rect [ 93.5712 690.84 216.3224 701.4 ] /Subtype /Link /Type /Annot
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/SaadMwa)
+>> /Border [ 0 0 0 ] /Rect [ 255.7816 690.84 340.3936 701.4 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://linkedin.com/in/saad-tariq-ab7827336)
+>> /Border [ 0 0 0 ] /Rect [ 385.7312 690.84 532.4624 701.4 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 12 0 R /MediaBox [ 0 0 612 792 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+9 0 obj
+<<
+/PageMode /UseNone /Pages 11 0 R /Type /Catalog
+>>
+endobj
+10 0 obj
+<<
+/Author (Saad Tariq) /CreationDate (D:20261223200537+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223200537+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Saad Tariq - Resume - Full-Stack Engineer) /Trapped /False
+>>
+endobj
+11 0 obj
+<<
+/Count 1 /Kids [ 8 0 R ] /Type /Pages
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2979
+>>
 stream
-BT
-/F1 22 Tf 50 740 Td (Saad Tariq) Tj
-/F2 11 Tf 0 -20 Td (Full-Stack Software Engineer | saadtariq.dev@gmail.com | github.com/SaadMwa) Tj
-0 -30 Td /F1 14 Tf (PROFESSIONAL EXPERIENCE) Tj
-0 -20 Td /F1 11 Tf (Full-Stack Developer - AlgoHub) Tj /F2 10 Tf 250 0 Td (July 2026 - Present) Tj
--250 -15 Td (Contributing across frontend, backend, database integration, and architecture decisions) Tj
-0 -12 Td (for client and hackathon projects using React, Next.js, Node.js, and Express.) Tj
-0 -25 Td /F1 11 Tf (Software Engineer - Fingerprint) Tj /F2 10 Tf 250 0 Td (June 2026 - July 2026) Tj
--250 -15 Td (Delivered production features using React, Node.js, TypeScript, and PostgreSQL. Extended REST APIs,) Tj
-0 -12 Td (wrote unit and integration tests, and contributed to Docker and GitHub Actions workflows.) Tj
-0 -30 Td /F1 14 Tf (FEATURED PROJECTS) Tj
-0 -20 Td /F1 11 Tf (VidaAI - AI Assessment Creator) Tj
-0 -14 Td /F2 10 Tf (BullMQ + Redis background queue, WebSocket real-time progress, Gemini API prompt engineering.) Tj
-0 -20 Td /F1 11 Tf (AI-Powered Store Management System) Tj
-0 -14 Td /F2 10 Tf (Production-grade SaaS platform with natural language store command parsing & JWT session auth.) Tj
-0 -20 Td /F1 11 Tf (University CMS and Website) Tj
-0 -14 Td /F2 10 Tf (Static-to-dynamic full-stack conversion with Next.js frontend, Express API, MySQL & CMS dashboard.) Tj
-0 -30 Td /F1 14 Tf (TECHNICAL SKILLS) Tj
-0 -20 Td /F2 10 Tf (Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Context API) Tj
-0 -15 Td (Backend: Node.js, Express.js, REST APIs, JWT Auth, WebSockets, Socket.io, WebRTC, Zod) Tj
-0 -15 Td (Databases: PostgreSQL, MongoDB, MySQL, Redis, BullMQ, IndexedDB) Tj
-0 -15 Td (DevOps & Testing: Docker, Docker Compose, Git, GitHub Actions, Vercel, Jest) Tj
-ET
-endstream
+Gb!#^>Bed`(4FN430.Tb>[P$`?7$hkV%XK!ak)q`]Eh_l)C)eU*6MI`nZsLq5_HnKFk>5/'EYS9F4j'1+(9d*(>/K`E!:2DJ[`*HfFCU;@!eaUP<7u(0"tZEq+/83HI-iHAdcK+`RbLHC:.6I2S=G!Mi6m-f\?4-R&o65XTOTck'$C@N<#XX-A[khQSA4:PCKOM5$`Os=O?cM$egX.\%5s.:>>AW0\s1tHem]ig3.(e?LTk4j(9E2p]Q#V+;A;qhdNf^E"I&Q8-?jKL!kKu(1Hfm0OVhP>]:[1\uXPZPATjZ)p:.QI.ON?#;9FkDVe6^?g1[7b`:PpD*$APJP[VWa34fRs(el+,W8#uK'tB[:II`A@G5sro\TAl9DB!,]ODKmY\$"Xeg/,1X_;i/e&h;e[\7.HHQ,%a&i<(:b;kIeHO"k"^%l8<I+f9FYsRS/jroaZPU+p)p^ZbLr/f3]V\VZQe![N4X\+u>)Jo`9&c.0U!A0&GqJS^n?p`c9"gtt2B\)T2D:`W)GbAmi*]Q+/*7NdlS#+uf_00t*7cT9YILlo/m]Z%$GT73s`rE/C^=C>k5IU@^rIrpUo``mlXMF.F9a>Kj+Xii)cXo9:`b?5\\S$g&N`nVB4knD^k_L>$3AdUV]</4#:\H0BGI)""jE[LmLWZ)"'*`8*f8*qP3CX<\J<4JuWJ#!G3XDG"<_4bqLEIk0L=h$srWIt37u/(6^Ekk(3!.-@3n$`('=e7VB!B+-$Xe$X+rZ:bUI@!XF&a*2XpbVL?Z7D:_Tt2Ra\&[-BU3'VaLMJ6?.m<6g)AQs%S,j%;DR__J!9"2!Jj4#&*7B$jKTt*"`TH=#T8mIKi4WB#oEgK0mUe.(i7Gi3/c3]&k4$T&Y:.sc&,3%m#q:NIC4^"c]@\C$i@tuEiY*LC0[Y^QJ,aZ<ebW7'dd9Lf+>qiKku`]Jk2.p&P/d+VN!TK<3!Fmknsi#0TDrr"s=cVa7oD):$'VIQ#nEGFRj8HLa\->P(Wl\,aL6@GU*\\);7M7In7o#i%1]:Hsngr=!8>GcV($L^Rt$I@,Vcb+=*,LJ2E+E`1eG8I]$ILVk)hsWrp!%:B:,Fj%gl*r?.ADPaVFlPI2pHmkgu2_#K'j9&`CW\0"E&C,?LA936R:EJcQrE/`eR,V':EN+C)3I92Zc3\(''htq@Wkc+.Pn%mgc:pmZ;@s.NMcB7D[HWu)F8;_RFFj>j.*MSH+/[0JD(qYjm)&:*SFldVMO\8.QkS_`oo;9B?DS%6"DKGH:QuZfPesnE!\cEI4i\dDAoRal/SsoSH<#JnKOQ2TG^-?8YF]QE*Z0:skE\Om#/`BeO%b4VK_=HXL$(t6M0pO"Pl?G&AIk3?uF\N^7]eKiB+-.e_$LcWUfr<(T2b9Za>k<R/=*SB!k^qVqQOFmPJkpTeLOV_7*.OO!naP"AIq1F0-@at:LSP@#kE]oD7BJK+02:=S9^#UOQ/)@g7fDkMJ)BQn/D>!n=DY[ZGGNl;/PVI)1Rm/0-g*3ZTr\bL]!"tL1'WWH!E\fCI7S!)D.KG\HF[\eBjI.GccKao<O/uEGKd4,\+1Pe9Ol&3>L8%Y;!PMS\GE$(]M>Glpm]CH%2NJ?EDH0`AX#j#V1j7!&E\q<&BI0C9H2`<Is+PW?<49AcRImm^Ik]Q3V4gBVp7"lAuQD>P!MC%NNKfLh<!UY8/s,!"VD6$+H-Xm+_O+U*`N6..""AHYV5o'@+ok-3\h%TepO&hLWOFHLXG'><o0%?%JX/\]5:8:ZWNks.ZJIAkQ:@/'<Qj.K;MOd&VOtc+M';c2\cP+g[_e,JJNs5W"Gp7KA6>,2+k(u8V/2>'E!Q':t_G,JJ,Y$QF<tf_.+A^Mf".]bb[)*h9N:dG$CMhKDkXt*VAgs]h/5.7cT8brSF>:,e5Kk>J$2BgMJskD"Ok$i7m(r@,%gDkl$E-k\:)l\/N/J&6K4o39kLB,ic)FAC:"V9YY+(YAKaLgFFtGoh&#sd-[5"CE(WG0O<o)[ei+O46a*'1XE,&!BDl8?1`r/K&6L*#2\ATTqkj;\YV(>%lkhhlkr;CdL/`'f>7dFI'*b[a'Var'\VC]7ITk]=/,e(RWg?tYaI+$R<RMZ/J\Ia&4[B!2BV(UBII_e;f[^r=YjgUE(Em3b\C><@?O<&l#?^P#+DerK'e2@"S4clWb[C?5'#Q>FM/[/2'M:#!!,Ce1uUJ1KOQ*4LaZG7%Br]gjIGa?SHr/I[_"u\ST8%V.<,].:<,6JRXk,&*bl(b*IbBn4rkrI<MgddnI.UnL[-!qi&319[Tpd1f$Lp.B.o.3ESb>+HtK4do>"93^%(+l-j?EQ;Q/aOX@RpK8Yf2&d`#+^oZf>Ke94-#a[O(F^jA(YWMPZcbkLF)1V`:^`lHDhVSHW_EF^K3c-dk</>f58%3-`hW)6.12Aq@t<-e_F*T'&TE?.!)G]dH+QO/<R`uLPpgF7kSY.H$\$_O]^nZXJ'-@RPWrCnti>%Y5jR-Rr]bsK`BZgEtuM19S]WeNrcIA1UCPa7n^N+57CF\&Ll7KkR!KYlC+^oVtaN+lI<).e$(J"GJ-btiod1ZhCt+q+c]&=RS@XdDbaN[i<INf[>Sj4"CU8#i`>"HaYe%>07!W'3eDGk6?iea\*i!/esi!h8#SC*TpW&#6d+>N'bOr@QO*cHB!#I2M3.Bm]IeY]AoA7uYAU8A*)l>NmcUOeRtY[<G&SA63qF+]Dthk9sMrh;rm5.$!so'X*2k$F:)]EtkLVgus/3kq(+g:mon;p#i#O27-jEo7!D0I/o:X4_%e0k,a#3RHF:b&8S]=PLTQ#a55?Wn8Ma>)p>?\9&#YS`3rFCI)#OP*Q:gFl7>]=CYG*)anO^qNX&:TCj/)h3E;s1>LN;h?c83U@`ejTFn$KNq^Vpt:W'8"V,C7J"E5QO.q-62_oR@`N#pFO"<-k-L/P2I?2Sos9T4g1^/Ns]X.LIfMIQMhdB;<<80PM<5?DIEe,~>endstream
 endobj
 xref
-0 7
+0 13
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000261 00000 n 
-0000000332 00000 n 
-0000000398 00000 n 
-trailer << /Size 7 /Root 1 0 R >>
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000516 00000 n 
+0000000689 00000 n 
+0000000880 00000 n 
+0000000995 00000 n 
+0000001220 00000 n 
+0000001289 00000 n 
+0000001595 00000 n 
+0000001655 00000 n 
+trailer
+<<
+/ID 
+[<d1716a448a4b4ad1e38812fee6fe2558><d1716a448a4b4ad1e38812fee6fe2558>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 10 0 R
+/Root 9 0 R
+/Size 13
+>>
 startxref
-1650
+4726
 %%EOF
