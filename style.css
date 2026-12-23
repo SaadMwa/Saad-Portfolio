@@ -671,21 +671,22 @@ section {
   cursor: pointer;
 }
 .card-btn-live {
-  background: var(--gradient);
-  color: #040810;
-}
-.card-btn-live:hover {
-  transform: translateY(-1px);
-  opacity: 0.9;
-}
-.card-btn-github {
   background: transparent;
   border: 1px solid var(--border);
   color: var(--muted);
 }
-.card-btn-github:hover {
+.card-btn-live:hover {
   border-color: var(--cyan);
   color: var(--cyan);
+}
+.card-btn-github {
+  background: var(--gradient);
+  border: 1px solid transparent;
+  color: #040810;
+}
+.card-btn-github:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
 }
 .card-note-badge {
   font-size: 0.8rem;
